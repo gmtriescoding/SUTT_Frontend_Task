@@ -1,0 +1,248 @@
+
+@font-face {
+  font-family: 'Cal Sans';
+  src: url('cal sans font') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(229, 228, 228);
+}
+
+a {
+  text-decoration: none; /* Removes underline from all links globally */
+}
+
+.navbar {
+  display: flex;                
+  justify-content: space-between; 
+  align-items:center;           
+  padding: 20px 220px;  
+  background-color: rgb(229, 228, 228);       
+}
+
+.logo{
+  font-family: 'Cal Sans', serif;
+  font-size: 28px;
+  font-weight: 600;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo a {
+  color: #000;
+}
+
+
+.nav-actions {
+  display: flex; 
+  align-items: center;
+  gap: 40px;  
+  text-decoration: none;
+  color: inherit;
+
+}
+
+.options{
+    font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #000;
+}
+.signin {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #000;
+  padding: 12px 20px;  
+}
+
+.right-side{
+    display: flex; 
+  align-items: center;
+    gap: 2px;
+}
+
+.getstarted {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color:white;
+  background-color: #000;
+  padding: 8px 20px;
+  border-radius: 8px;
+}
+
+.main{
+    max-width: 1200px;
+    min-width: 400px;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.Scheduling{
+display: flex; 
+justify-content:space-between;
+background-color: rgb(200, 227, 236);
+  padding: 10px 22px;
+  border-radius: 8px 8px 0 0;
+}
+
+
+.para{
+    font-family: 'Inter',sans-serif;
+    font-size: 15px;
+    background-color: rgb(200, 227, 236);
+    letter-spacing: 0.5px;
+    color: black;
+
+}
+
+.Learn{
+    font-family: 'Inter',sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    color: black;
+  background-color: rgb(7, 82, 244);
+  padding: 6px 20px;
+  border-radius: 8px;
+}
+
+.hero{
+    background-color: white;
+    border-radius: 12px; 
+ padding: 80px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-left {
+
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.version{
+  position: relative;
+  bottom:90px;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  padding: 4px 12px;
+  font-size: 12px;
+  width: fit-content;
+  font-family: 'Cal Sans',sans-serif;
+    background-color: rgb(229, 228, 228);
+}
+
+.hero-left h1 {
+  position: relative;
+  bottom:100px;
+    font-family: 'Cal Sans', sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #000;
+}
+
+.hero-desc {
+  position: relative;
+  left:  10px;
+  bottom:100px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+    letter-spacing: 0.5px;
+  color: lightslategray;
+  line-height: 1.6;
+}
+
+.btn-google {
+position: relative;
+  left:  10px;
+  bottom:100px;
+  background-color: #000;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  width: 500px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-email {
+    position: relative;
+  left:  10px;
+  bottom:100px;
+  background-color: #f5f5f5;
+  color: #000;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  padding: 8px 20px;
+  border-radius: 12px;
+  width: 500px;
+  text-decoration: none;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.no-card {
+position: relative;
+  left:  10px;
+  bottom:100px;
+  font-size: 15px;
+    letter-spacing: 0.5px;
+
+  color: #888;
+  text-align: left;
+  font-family: 'Inter', sans-serif;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  gap:70px;
+}
+
+.calender{       
+  flex: 1;
+  min-height: 400px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.calender img{
+  width:600px;
+  height:400px;
+}
+
+.reviews{
+  position: relative;
+    bottom: 30px;
+
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: flex-start;
+width:115px;
+height:200px;
+}
+
+
+
+
+
